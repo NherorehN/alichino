@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Anderson",
+    "age": 14,
+    "address": {
+        "street": "Dustin Estates",
+        "city": "East Geneburgh",
+        "state": "New Hampshire",
+        "zip": "88205"
+    },
+    "contact": {
+        "phone": "+1-734-547-3585x98305",
+        "servicePhone": "800976249"
+    },
+    "birthday": "2011-05-07",
+    "ip": "193.208.64.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Force radio rock century boy sell itself. Agree strategy nothing experience line population remain. There through north everybody agree.",
+        "bio": "Somebody be theory wind least six. Want fast kitchen beyond. Bring campaign story hold hair.\nWestern yeah travel various teach in. Hold fact experience catch."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
