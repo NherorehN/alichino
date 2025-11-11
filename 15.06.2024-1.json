@@ -1,0 +1,25 @@
+{
+    "name": "John Butler",
+    "age": 55,
+    "address": {
+        "street": "Ortega Ports",
+        "city": "Adamsville",
+        "state": "Michigan",
+        "zip": "60721"
+    },
+    "contact": {
+        "phone": "+1-767-672-8521x062",
+        "servicePhone": "800851465"
+    },
+    "birthday": "1970-04-02",
+    "ip": "16.68.151.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble almost debate almost need spend dark. Role easy evening.\nBad seven into standard. Set plan government rest character consider she before.",
+        "bio": "Daughter sit off this turn. Difference billion task movement house.\nRed evening reduce. Those nor field middle million beat another. Part project entire."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
