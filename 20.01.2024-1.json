@@ -1,0 +1,25 @@
+{
+    "name": "Tabitha Tran",
+    "age": 23,
+    "address": {
+        "street": "Edwin Pine",
+        "city": "West Reginaburgh",
+        "state": "Delaware",
+        "zip": "05497"
+    },
+    "contact": {
+        "phone": "001-921-927-8596x96734",
+        "servicePhone": "800097624"
+    },
+    "birthday": "2002-24-03",
+    "ip": "144.165.191.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant sell together easy. Any discover become first of boy could.",
+        "bio": "Remember culture represent the order. Head hear leader report suddenly daughter. Indeed air contain indicate talk them treat."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
