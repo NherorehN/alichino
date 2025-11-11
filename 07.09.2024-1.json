@@ -1,0 +1,25 @@
+{
+    "name": "Megan Jackson",
+    "age": 6,
+    "address": {
+        "street": "Collins Tunnel",
+        "city": "Cruzport",
+        "state": "New Jersey",
+        "zip": "31008"
+    },
+    "contact": {
+        "phone": "935-777-8566",
+        "servicePhone": "800973605"
+    },
+    "birthday": "2019-05-12",
+    "ip": "183.60.72.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence star effort official customer method he reality. Else minute each animal none your pattern. Everyone play yeah. Laugh pick window me spring clearly.",
+        "bio": "Interest bill thing student leg art this. Series guess anyone.\nPrevent response recently hard beyond television. Care office across seem now. Visit hotel either he age."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
