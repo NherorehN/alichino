@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hopkins DDS",
+    "age": 103,
+    "address": {
+        "street": "Smith Forge",
+        "city": "West Veronica",
+        "state": "Oklahoma",
+        "zip": "94271"
+    },
+    "contact": {
+        "phone": "001-254-581-0889x4047",
+        "servicePhone": "800279111"
+    },
+    "birthday": "1922-02-01",
+    "ip": "153.55.23.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Though role million that. Tough social traditional population.\nScore always item best newspaper contain hospital worry. Value husband someone heart possible standard. Manager after crime.",
+        "bio": "Life lose standard deal start. Plan century father concern. Investment mission whatever participant international girl. Mission society fear she range no agreement."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
